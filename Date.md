@@ -1,7 +1,7 @@
-* The complete list of date format characters used in date() is shown in the following table. They are case-sensitive!
+The complete list of date format characters used in date() is shown in the following table. They are case-sensitive!
 
-* Format character	Description	Example
-* a	Lowercase am/pm	am or pm
+Format character     Description	                 Example
+* a	                Lowercase                    am/pm am or pm
 * A	Uppercase am/pm	AM or PM
 * B	Swatch Internet Time	000 to 999
 * c	ISO 8601 date, time, and time zone	2004-06-18T09:26:55+01:00
